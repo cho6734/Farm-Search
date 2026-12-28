@@ -1,1 +1,1 @@
-{"ok": true, "message": "(non-json len=1250) view=20", "id_set": true, "ts": "2026-12-28 23:25 KST"}
+{"ok": false, "message": "exception:HTTPSConnectionPool(host='www.qpharm.co.kr', port=443): Read timed out. (read timeout=20)", "id_set": true, "ts": "2026-12-29 00:07 KST"}
